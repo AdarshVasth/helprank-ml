@@ -1,0 +1,26 @@
+[
+  {
+    "test_queries": 20,
+    "test_items": 160,
+    "k": 1,
+    "train_pair_rows": 2306,
+    "mean_learned_ndcg": 0.9714285714285715,
+    "mean_match_only_ndcg": 0.761904761904762
+  },
+  {
+    "test_queries": 20,
+    "test_items": 160,
+    "k": 3,
+    "train_pair_rows": 2306,
+    "mean_learned_ndcg": 0.9888429223197942,
+    "mean_match_only_ndcg": 0.8261159304040262
+  },
+  {
+    "test_queries": 20,
+    "test_items": 160,
+    "k": 5,
+    "train_pair_rows": 2306,
+    "mean_learned_ndcg": 0.9789234795964077,
+    "mean_match_only_ndcg": 0.8652053699445565
+  }
+]
